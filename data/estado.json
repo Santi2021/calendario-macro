@@ -1548,7 +1548,7 @@
   },
   "priv.scentia|2026-11-25|": {
    "estado": "demorado",
-   "no_estaba": "2026-11-30T22:39-03:00"
+   "no_estaba": "2026-12-01T09:07-03:00"
   },
   "bcra.estado_resumido|2026-11-26|2026-11-23": {
    "estado": "sin_metodo"
@@ -1580,7 +1580,7 @@
   },
   "priv.utdt_ei|2026-11-26|": {
    "estado": "demorado",
-   "no_estaba": "2026-11-30T22:39-03:00"
+   "no_estaba": "2026-12-01T09:07-03:00"
   },
   "bcra.cambiario|2026-11-27|": {
    "estado": "confirmado",
@@ -1648,6 +1648,29 @@
   },
   "priv.ecogo_semanal|2026-11-30|": {
    "estado": "sin_metodo"
+  },
+  "priv.acara|2026-12-01|": {
+   "estado": "confirmado",
+   "fecha_real": "2026-11-30",
+   "evidencia": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWk5hdFhCNS1qaGN1bER4Z3lVQXJzQVBJR0dRbUswTWZKMjd4OURzX3RWZm5jRVhqVEp2NDVRQlhmLUpUaTlWWHJzSXpxWWprSzU4dnl4T0kwY2lldEhaX3RYekhmUWNJRHdFZ1RMcG9aT3Jia0NzM05NNVBIb0x0Sk0zTzNLelBvYkxpSlJTMDdKS3VLMEdfREE3WFkxaTRlNHY3TTZ6UmdIWEozLW1DZmk5MlVqT2FiQ0ZTVi11a1I4bV96eW1N?oc=5",
+   "metodo": "prensa",
+   "confirmado_el": "2026-12-01",
+   "desvio_dias": -1,
+   "visto": "2026-12-01T09:07-03:00"
+  },
+  "priv.ciara_cec|2026-12-01|": {
+   "estado": "confirmado",
+   "fecha_real": "2026-12-01",
+   "evidencia": "https://www.ciaracec.com.ar/ciara/Informaci%C3%B3n/Liquidaci%C3%B3n%20Mensual",
+   "metodo": "pagina_lista",
+   "confirmado_el": "2026-12-01",
+   "desvio_dias": 0,
+   "visto": "2026-12-01T09:07-03:00",
+   "hora_detectada": "09:07"
+  },
+  "priv.recaudacion_arca|2026-12-01|": {
+   "estado": "programado",
+   "no_estaba": "2026-12-01T09:07-03:00"
   }
  },
  "salud": {
@@ -1669,9 +1692,8 @@
   "bcra_calendario": "43fc33ea4825e463689a772a96412fa22460f4768d75f0c8ac3f17c2a461507c",
   "indec_1sem_prox": "17881e7928599de05dd71001f40a4ae20f1795c51f9cc84195711f3cc3fb53f3"
  },
- "ultima_corrida": "2026-11-30T22:39:32-03:00",
+ "ultima_corrida": "2026-12-01T09:07:36-03:00",
  "corridas": [
-  "2026-11-24T20:37-03:00",
   "2026-11-24T21:07-03:00",
   "2026-11-25T02:02-03:00",
   "2026-11-25T05:18-03:00",
@@ -1790,6 +1812,7 @@
   "2026-11-30T20:07-03:00",
   "2026-11-30T20:37-03:00",
   "2026-11-30T21:07-03:00",
-  "2026-11-30T22:39-03:00"
+  "2026-11-30T22:39-03:00",
+  "2026-12-01T09:07-03:00"
  ]
 }

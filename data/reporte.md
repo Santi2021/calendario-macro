@@ -1,6 +1,13 @@
-# Reporte del 2026-11-30
+# Reporte del 2026-12-01
+
+## Confirmados
+- 2026-12-01 Patentamientos ACARA: prensa (desvío -1 días)
+- 2026-12-01 Liquidación CIARA-CEC: pagina_lista
 
 ## Hoy se publica
-- 16:00 Dotación de personal de la administración pública nacional, empresas y sociedades. Octubre 2026
-- 16:00 INDEC Informa
-- Relevamiento semanal EcoGo
+- Patentamientos ACARA
+- Liquidación CIARA-CEC
+- Recaudación ARCA
+
+## Log técnico
+[fallo] priv.recaudacion_arca prensa: Google News HTTP 429
