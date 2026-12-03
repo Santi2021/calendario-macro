@@ -1,8 +1,5 @@
 # Reporte del 2026-12-03
 
-## Confirmados
-- 2026-12-03 Despachos de cemento: pagina_periodo
-
 ## Hoy se publica
 - Estado resumido de activos y pasivos del BCRA
 - 16:00 Cuentas por sectores institucionales. Sector sociedades financieras. Subsectores banco central, sociedades de depósito excepto el banco central y fondos del mercado monetario. Año 2025
