@@ -1,14 +1,12 @@
-# Reporte del 2026-12-03
+# Reporte del 2026-12-04
 
 ## Confirmados
-- 2026-12-03 ADEFA: archivo
+- 2026-12-02 Etapas de fractura Vaca Muerta: prensa
 
 ## Hoy se publica
-- Estado resumido de activos y pasivos del BCRA
-- 16:00 Cuentas por sectores institucionales. Sector sociedades financieras. Subsectores banco central, sociedades de depósito excepto el banco central y fondos del mercado monetario. Año 2025
-- 16:00 Cuentas por sectores institucionales. Sector gobierno general. Año 2025
-- 16:00 Cuentas por sectores institucionales. El resto del mundo. Año 2025
-- 16:00 Formación bruta de capital fijo del sector gobierno general. Año 2025
-- ADEFA
-- Panorama Agrícola Semanal BCBA
-- Despachos de cemento
+- Relevamiento de Expectativas de Mercado (REM)
+- 16:00 Accesos a internet. Tercer trimestre de 2026
+- 16:00 Índice de producción industrial pesquero (IPI pesquero). Octubre de 2026
+- Informativo semanal BCR
+- Costos transporte FADEEAC
+- Inflación semanal alimentos LCG
