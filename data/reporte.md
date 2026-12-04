@@ -1,7 +1,7 @@
 # Reporte del 2026-12-04
 
 ## Confirmados
-- 2026-12-02 Etapas de fractura Vaca Muerta: prensa
+- 2026-12-04 Relevamiento de Expectativas de Mercado (REM): prensa (desvío -1 días)
 
 ## Hoy se publica
 - Relevamiento de Expectativas de Mercado (REM)
