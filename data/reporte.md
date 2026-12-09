@@ -1,8 +1,7 @@
 # Reporte del 2026-12-09
 
 ## Confirmados
-- 2026-12-09 Índice de producción industrial minero (IPI minero). Octubre de 2026: indec_informes
-- 2026-12-09 Indicadores de coyuntura de la actividad de la construcción. Octubre de 2026: indec_informes
+- 2026-12-09 Informe Monetario Mensual: bcra_listado
 
 ## Hoy se publica
 - Informe Monetario Mensual
