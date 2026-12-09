@@ -1,8 +1,5 @@
 # Reporte del 2026-12-09
 
-## Confirmados
-- 2026-12-09 Índice de producción industrial manufacturero (IPI manufacturero). Octubre de 2026: prensa (desvío -1 días)
-
 ## Hoy se publica
 - Informe Monetario Mensual
 - 16:00 Índice de producción industrial manufacturero (IPI manufacturero). Octubre de 2026
