@@ -1,7 +1,7 @@
 # Reporte del 2026-12-09
 
 ## Confirmados
-- 2026-12-09 Informe Monetario Mensual: bcra_listado
+- 2026-12-09 Llamado a licitación del Tesoro: gob_noticias
 
 ## Hoy se publica
 - Informe Monetario Mensual

@@ -1865,8 +1865,15 @@
    "hora_desde": "16:07"
   },
   "priv.llamado_tesoro|2026-12-09|": {
-   "estado": "programado",
-   "no_estaba": "2026-12-09T17:07-03:00"
+   "estado": "confirmado",
+   "fecha_real": "2026-12-09",
+   "evidencia": "https://www.argentina.gob.ar/noticias/llamado-licitacion-de-instrumentos-del-tesoro-nacional-denominados-en-pesos-y-en-dolares-18",
+   "metodo": "gob_noticias",
+   "confirmado_el": "2026-12-09",
+   "desvio_dias": 0,
+   "visto": "2026-12-09T17:37-03:00",
+   "hora_detectada": "17:37",
+   "hora_desde": "17:07"
   }
  },
  "salud": {
@@ -1888,9 +1895,8 @@
   "bcra_calendario": "43fc33ea4825e463689a772a96412fa22460f4768d75f0c8ac3f17c2a461507c",
   "indec_1sem_prox": "17881e7928599de05dd71001f40a4ae20f1795c51f9cc84195711f3cc3fb53f3"
  },
- "ultima_corrida": "2026-12-09T17:07:25-03:00",
+ "ultima_corrida": "2026-12-09T17:37:38-03:00",
  "corridas": [
-  "2026-12-03T14:07-03:00",
   "2026-12-03T14:37-03:00",
   "2026-12-03T15:07-03:00",
   "2026-12-03T15:37-03:00",
@@ -2009,6 +2015,7 @@
   "2026-12-09T15:37-03:00",
   "2026-12-09T16:10-03:00",
   "2026-12-09T16:37-03:00",
-  "2026-12-09T17:07-03:00"
+  "2026-12-09T17:07-03:00",
+  "2026-12-09T17:37-03:00"
  ]
 }
