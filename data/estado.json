@@ -1821,6 +1821,31 @@
    "desvio_dias": 0,
    "visto": "2026-12-06T10:17-03:00",
    "hora_detectada": "10:17"
+  },
+  "bcra.imm|2026-12-09|": {
+   "estado": "programado",
+   "no_estaba": "2026-12-09T04:52-03:00"
+  },
+  "indec.ipi_manuf|2026-12-09|2026-10": {
+   "estado": "confirmado",
+   "fecha_real": "2026-12-08",
+   "evidencia": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObjFycThtTkJJWU11V2pOd2FDZGYzaUU4bFJsd1REWTJCWHNuam5TSU1jWlNPcG5uUDFrclRXU25SMnFLMm9tUnpQVUNNQmdfaUx6Slc3a1FRTV83cjZvOHg1bDdsMFNNVl95ZXNWNTkzeURnWjVOWHRfYTZ4YWVNWGNNYlQxMjMtaHdlcGN2OHQxVFp1ZE9CcHZwajR5YmRRYlBmWEFoMjJJb2dYMmduZ21TTm9wYlh2aXdZdUxscjNqWTRGWXpWWDRxZGpWa0IwbTE2RHM2UdIB3AFBVV95cUxPTWFDWHRFaVVqVmZmUlRVeGJUdDBNWlVTbXNSTkNpeDJ5YzdfSm5nMDNqbDhJLXc0dUh5WjJ3ZGFna1ZMRGhLOHc5RXVrRjhfbnh3cUREUUxXUHdxRWNiU3UtelZUQ1VwMzZIQkt6eV9FS2tZeVVHZVQ2YTBJRFFoV21NRVNxRVA1OTlUR1k3Nm8xenlYS3pEeDlVanRfNi1KMEEzdGtRM0ZzM3lTbGZ2ZzRkek0xOG1RZ1BtMXEtRDdyUHZ0eG5NdHFDbk5lc2tXa1Rvd2hNS09tbnNU?oc=5",
+   "metodo": "prensa",
+   "confirmado_el": "2026-12-09",
+   "desvio_dias": -1,
+   "visto": "2026-12-09T04:52-03:00"
+  },
+  "indec.ipi_minero|2026-12-09|2026-10": {
+   "estado": "programado",
+   "no_estaba": "2026-12-09T04:52-03:00"
+  },
+  "indec.isac|2026-12-09|2026-10": {
+   "estado": "programado",
+   "no_estaba": "2026-12-09T04:52-03:00"
+  },
+  "priv.llamado_tesoro|2026-12-09|": {
+   "estado": "programado",
+   "no_estaba": "2026-12-09T04:52-03:00"
   }
  },
  "salud": {
@@ -1842,9 +1867,8 @@
   "bcra_calendario": "43fc33ea4825e463689a772a96412fa22460f4768d75f0c8ac3f17c2a461507c",
   "indec_1sem_prox": "17881e7928599de05dd71001f40a4ae20f1795c51f9cc84195711f3cc3fb53f3"
  },
- "ultima_corrida": "2026-12-08T21:07:38-03:00",
+ "ultima_corrida": "2026-12-09T04:52:15-03:00",
  "corridas": [
-  "2026-12-02T18:07-03:00",
   "2026-12-02T18:25-03:00",
   "2026-12-02T18:37-03:00",
   "2026-12-02T19:07-03:00",
@@ -1963,6 +1987,7 @@
   "2026-12-08T20:07-03:00",
   "2026-12-08T20:25-03:00",
   "2026-12-08T20:37-03:00",
-  "2026-12-08T21:07-03:00"
+  "2026-12-08T21:07-03:00",
+  "2026-12-09T04:52-03:00"
  ]
 }
