@@ -1877,18 +1877,25 @@
   },
   "indec.issp|2026-12-10|2026-09": {
    "estado": "programado",
-   "no_estaba": "2026-12-10T11:37-03:00"
+   "no_estaba": "2026-12-10T12:07-03:00"
   },
   "priv.bcba_pas|2026-12-10|": {
    "estado": "sin_metodo"
   },
   "priv.construya|2026-12-10|": {
-   "estado": "programado",
-   "no_estaba": "2026-12-10T11:37-03:00"
+   "estado": "confirmado",
+   "fecha_real": "2026-12-10",
+   "evidencia": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYjF0bF9uY2xLVUpoUWd5ekNzenBOMlQyVHZCSlBkYm8tMlV5MzVkeW12VU85al9CWjFKanVuY3ZfdC1kdk4yNVJqV3d5eXFGbVlDUUczZ2hmUXE1MWVLM1VicUJJejM2N0I4bWJ4UnZvTXJlNXdoUmxVUkN4WXhzSWdPd1NLd1RtZ3pibUtMSFd6Q3Znbjd0R0xmaHd6Mk4wTTFWeFE5N25jTHlPLVpXbk83RjZhRktrbjdUR0VqT0VlV2dwTXE1ZW54clFwQnE30gHWAUFVX3lxTE1NWFN2NDVnWi0xT1NFV0lra3FDdmdtTEYxQVNZMDcxTWRpbkd4Ui10NjNnLTlLSjZrT1FHSVkwal9KeUp5RDlzUzhSYTZUYkgtQmVXMUlqR2EtSHBFLW5VX0Nmc3AtOXhMdkV0THBLdmRnZHUxTmhyR2EtYy1BSy1iOVlBaFhiYS1MWE1zcW41cDVxc0pfamx0UmpqUEgwMlpGeG55LU9xbU5OallZR3BDY3FZSDVVVnZVU1pUNHdXVk9qOEp0bmVfM0ZrTTE0YXUtRzExOEE?oc=5",
+   "metodo": "prensa",
+   "confirmado_el": "2026-12-10",
+   "desvio_dias": 0,
+   "visto": "2026-12-10T12:07-03:00",
+   "hora_detectada": "12:07",
+   "hora_desde": "11:37"
   },
   "priv.usda_wasde|2026-12-10|2026-12": {
    "estado": "programado",
-   "no_estaba": "2026-12-10T11:37-03:00"
+   "no_estaba": "2026-12-10T12:07-03:00"
   }
  },
  "salud": {
@@ -1910,9 +1917,8 @@
   "bcra_calendario": "43fc33ea4825e463689a772a96412fa22460f4768d75f0c8ac3f17c2a461507c",
   "indec_1sem_prox": "17881e7928599de05dd71001f40a4ae20f1795c51f9cc84195711f3cc3fb53f3"
  },
- "ultima_corrida": "2026-12-10T11:37:29-03:00",
+ "ultima_corrida": "2026-12-10T12:07:37-03:00",
  "corridas": [
-  "2026-12-04T05:43-03:00",
   "2026-12-04T09:07-03:00",
   "2026-12-04T09:37-03:00",
   "2026-12-04T10:07-03:00",
@@ -2031,6 +2037,7 @@
   "2026-12-10T10:37-03:00",
   "2026-12-10T11:07-03:00",
   "2026-12-10T11:18-03:00",
-  "2026-12-10T11:37-03:00"
+  "2026-12-10T11:37-03:00",
+  "2026-12-10T12:07-03:00"
  ]
 }
