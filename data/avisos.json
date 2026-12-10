@@ -12,10 +12,10 @@
   "priv.scentia|2026-11-25|",
   "priv.utdt_ei|2026-11-26|"
  ],
- "manana": "2026-12-09",
+ "manana": "2026-12-10",
  "ultimo_resultado": {
-  "cuando": "2026-12-09T19:07-03:00",
-  "tipo": "cierre",
+  "cuando": "2026-12-10T09:07-03:00",
+  "tipo": "manana",
   "resultado": "ok"
  },
  "cierre": "2026-12-09"
