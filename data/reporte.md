@@ -1,8 +1,5 @@
 # Reporte del 2026-12-15
 
-## Confirmados
-- 2026-12-15 Índice de precios al consumidor (IPC). Cobertura nacional. Noviembre de 2026: prensa (desvío -1 días)
-
 ## Hoy se publica
 - Bandas cambiarias: proyección del mes siguiente
 - 16:00 Valorización mensual de la canasta básica alimentaria (CBA) y de la canasta básica total (CBT). Noviembre de 2026
