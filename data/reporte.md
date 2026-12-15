@@ -7,3 +7,6 @@
 - Licitación Letras PBA
 - RIPTE. Octubre de 2026
 - Situación y evolución del trabajo registrado (SIPA). Septiembre de 2026
+
+## Log técnico
+[sondeo] indec_informes: https://www.indec.gob.ar/Institucional/Indec/InformesTecnicos: HTTPSConnectionPool(host='www.indec.gob.ar', port=443): Max retries exceeded with url: /Instituci
