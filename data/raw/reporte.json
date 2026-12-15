@@ -16,6 +16,6 @@
  "NE.TRD.GNFS.ZS": 504,
  "NY.GDP.MKTP.CD": 504,
  "BN.CAB.XOKA.GD.ZS": 504,
- "BN.CAB.XOKA.CD": 504,
+ "BN.CAB.XOKA.CD": "[fallo] HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=120)",
  "NY.GDP.MKTP.KD": 504
 }
