@@ -1953,6 +1953,33 @@
   },
   "priv.ecogo_semanal|2026-12-14|": {
    "estado": "sin_metodo"
+  },
+  "bcra.bandas_cambiarias|2026-12-15|": {
+   "estado": "sin_metodo"
+  },
+  "indec.cba_cbt|2026-12-15|2026-11": {
+   "estado": "programado",
+   "no_estaba": "2026-12-15T06:55-03:00"
+  },
+  "indec.ipc|2026-12-15|2026-11": {
+   "estado": "confirmado",
+   "fecha_real": "2026-12-14",
+   "evidencia": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVhjRjdNa0FQdDlfUDgxSzVKdEF1cWxuSVJ2R3Vqa3oxcWdBX19selJYR3piMnR2eEJ6WXZ1MkFQNFFYOGtRSzNVenhjOWgyWHZ0Vi1YNVQ2czd1QzVKYlJlWloxdkp0MW4yYUstU1pnTkpHSmt4a1BWcUlIY21LTFg3ZDZ2bWRqaTNLVmtGaVF2eFBRX3pyMXlDbmNHcWZ5cjhJX0FiNnBTTGt5UjBVaG9CM2JFMVJpZDZTRnZXUkPSAdsBQVVfeXFMUFNhZ3Y5aHU3anFNeUlaZF84R1NydndLVzJzWlNiY0RRZTh6MXRlbEY3UjZGcHVJQTdYcXJMay1NMGN0dHlVcm9LYjB4VThlbFBFTld2NzJCUG1TemxQVnhNQkpzdklRZU9BaHpkcE0wS01FRjhZWjI1bHFrc0xiUUctTXJ2eEtSdVAzbmF1YXE4NGExSm1nSG1sbVRsRVJHYm1jbHZXeUpKRHBHWXdOQlNrX2dHMVZtT0RZZzU0dGhUc1BSLXU0VEFhVHpTMklwYXNiVFFfMThnanBv?oc=5",
+   "metodo": "prensa",
+   "confirmado_el": "2026-12-15",
+   "desvio_dias": -1,
+   "visto": "2026-12-15T06:55-03:00"
+  },
+  "priv.letras_pba|2026-12-15|": {
+   "estado": "sin_metodo"
+  },
+  "priv.ripte_eil|2026-12-15|2026-10": {
+   "estado": "programado",
+   "no_estaba": "2026-12-15T06:55-03:00"
+  },
+  "priv.sipa|2026-12-15|2026-09": {
+   "estado": "programado",
+   "no_estaba": "2026-12-15T06:55-03:00"
   }
  },
  "salud": {
@@ -1974,9 +2001,8 @@
   "bcra_calendario": "43fc33ea4825e463689a772a96412fa22460f4768d75f0c8ac3f17c2a461507c",
   "indec_1sem_prox": "17881e7928599de05dd71001f40a4ae20f1795c51f9cc84195711f3cc3fb53f3"
  },
- "ultima_corrida": "2026-12-14T21:07:33-03:00",
+ "ultima_corrida": "2026-12-15T06:55:40-03:00",
  "corridas": [
-  "2026-12-08T19:07-03:00",
   "2026-12-08T19:37-03:00",
   "2026-12-08T20:07-03:00",
   "2026-12-08T20:25-03:00",
@@ -2095,6 +2121,7 @@
   "2026-12-14T19:37-03:00",
   "2026-12-14T20:07-03:00",
   "2026-12-14T20:37-03:00",
-  "2026-12-14T21:07-03:00"
+  "2026-12-14T21:07-03:00",
+  "2026-12-15T06:55-03:00"
  ]
 }
