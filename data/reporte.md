@@ -6,6 +6,3 @@
 - 16:00 Utilización de la capacidad instalada en la industria (UCII). Octubre de 2026
 - CICCRA carne
 - IPI FIEL
-
-## Log técnico
-[fallo] indec.salarios prensa: Google News HTTP 429
