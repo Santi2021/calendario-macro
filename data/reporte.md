@@ -1,9 +1,8 @@
-# Reporte del 2026-12-15
+# Reporte del 2026-12-16
 
 ## Hoy se publica
-- Bandas cambiarias: proyección del mes siguiente
-- 16:00 Valorización mensual de la canasta básica alimentaria (CBA) y de la canasta básica total (CBT). Noviembre de 2026
-- 16:00 Índice de precios al consumidor (IPC). Cobertura nacional. Noviembre de 2026
-- Licitación Letras PBA
-- RIPTE. Octubre de 2026
-- Situación y evolución del trabajo registrado (SIPA). Septiembre de 2026
+- 16:00 Informe de avance del nivel de actividad. Tercer trimestre de 2026
+- 16:00 Índice de salarios. Octubre de 2026
+- 16:00 Utilización de la capacidad instalada en la industria (UCII). Octubre de 2026
+- CICCRA carne
+- IPI FIEL
