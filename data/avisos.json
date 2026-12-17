@@ -14,9 +14,9 @@
  ],
  "manana": "2026-12-17",
  "ultimo_resultado": {
-  "cuando": "2026-12-17T09:07-03:00",
-  "tipo": "manana",
+  "cuando": "2026-12-17T19:07-03:00",
+  "tipo": "cierre",
   "resultado": "ok"
  },
- "cierre": "2026-12-16"
+ "cierre": "2026-12-17"
 }
