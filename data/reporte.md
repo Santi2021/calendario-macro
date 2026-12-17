@@ -7,3 +7,6 @@
 - Panorama Agrícola Semanal BCBA
 - Resultado fiscal SPN
 - ICC Di Tella
+
+## Log técnico
+[fallo] priv.utdt_icc prensa: Google News HTTP 429
