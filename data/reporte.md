@@ -7,3 +7,6 @@
 - Panorama Agrícola Semanal BCBA
 - Resultado fiscal SPN
 - ICC Di Tella
+
+## Log técnico
+[fallo] priv.utdt_icc prensa: https://news.google.com/rss/search?q=%22confianza+del+consumidor%22+%22Di+Tella%22+after:2026-12-13+before:2026-12-18&hl=es-419&gl=AR&ceid=AR:es-419: HTTP 503
