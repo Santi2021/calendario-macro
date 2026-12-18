@@ -1,8 +1,5 @@
 # Reporte del 2026-12-18
 
-## Confirmados
-- 2026-12-18 ADIMRA metalurgia: prensa
-
 ## Hoy se publica
 - Informe sobre Bancos
 - Estado resumido de activos y pasivos del BCRA
