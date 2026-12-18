@@ -2098,26 +2098,33 @@
   },
   "priv.utdt_icc|2026-12-17|": {
    "estado": "programado",
-   "no_estaba": "2026-12-18T09:07-03:00"
+   "no_estaba": "2026-12-18T09:37-03:00"
   },
   "bcra.bancos|2026-12-18|": {
    "estado": "programado",
-   "no_estaba": "2026-12-18T09:07-03:00"
+   "no_estaba": "2026-12-18T09:37-03:00"
   },
   "bcra.estado_resumido|2026-12-18|2026-12-15": {
    "estado": "sin_metodo"
   },
   "indec.eph_mercado_trabajo|2026-12-18|2026-Q3": {
    "estado": "programado",
-   "no_estaba": "2026-12-18T09:07-03:00"
+   "no_estaba": "2026-12-18T09:37-03:00"
   },
   "indec.ica|2026-12-18|2026-11": {
    "estado": "programado",
-   "no_estaba": "2026-12-18T09:07-03:00"
+   "no_estaba": "2026-12-18T09:37-03:00"
   },
   "priv.adimra|2026-12-18|": {
-   "estado": "programado",
-   "no_estaba": "2026-12-18T02:07-03:00"
+   "estado": "confirmado",
+   "fecha_real": "2026-12-18",
+   "evidencia": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVEpkdzBsbG5nbDJ0SXRFSGVtSXlPVWVjZHVtQUhwcDJyVUlycFllaGhpOHA4NGtfN2t4NklqTEpYS1VvWnJQWGtZT004Z2xxbWJRMEU5SkJwc01rVFoxakFtZnFGam03YUpLMDNxU1RHS0QtU3ZrTklPWkc3LVB2bENwbU82VVJRLWVzUzIwOGFLZWt4eFVFd1VWLXZHaWVKUUhGNXlXdFdQbTJ4Zy1VQ3JZcDVwU0dKb3JYUUJCQQ?oc=5",
+   "metodo": "prensa",
+   "confirmado_el": "2026-12-18",
+   "desvio_dias": 0,
+   "visto": "2026-12-18T09:37-03:00",
+   "hora_detectada": "09:37",
+   "hora_desde": "02:07"
   },
   "priv.bcr_semanal|2026-12-18|": {
    "estado": "sin_metodo"
@@ -2128,7 +2135,7 @@
  },
  "salud": {
   "bcra_publicacion": 0,
-  "prensa": 1,
+  "prensa": 0,
   "bcra_listado": 0,
   "xlsx_modificado": 0,
   "indec_informes": 0,
@@ -2145,9 +2152,8 @@
   "bcra_calendario": "43fc33ea4825e463689a772a96412fa22460f4768d75f0c8ac3f17c2a461507c",
   "indec_1sem_prox": "17881e7928599de05dd71001f40a4ae20f1795c51f9cc84195711f3cc3fb53f3"
  },
- "ultima_corrida": "2026-12-18T09:09:25-03:00",
+ "ultima_corrida": "2026-12-18T09:37:51-03:00",
  "corridas": [
-  "2026-12-11T21:07-03:00",
   "2026-12-12T02:40-03:00",
   "2026-12-12T10:17-03:00",
   "2026-12-12T11:41-03:00",
@@ -2266,6 +2272,7 @@
   "2026-12-17T21:07-03:00",
   "2026-12-17T22:19-03:00",
   "2026-12-18T02:07-03:00",
-  "2026-12-18T09:09-03:00"
+  "2026-12-18T09:09-03:00",
+  "2026-12-18T09:37-03:00"
  ]
 }
