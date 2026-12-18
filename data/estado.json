@@ -2098,11 +2098,18 @@
   },
   "priv.utdt_icc|2026-12-17|": {
    "estado": "programado",
-   "no_estaba": "2026-12-18T16:37-03:00"
+   "no_estaba": "2026-12-18T17:37-03:00"
   },
   "bcra.bancos|2026-12-18|": {
-   "estado": "programado",
-   "no_estaba": "2026-12-18T16:37-03:00"
+   "estado": "confirmado",
+   "fecha_real": "2026-12-18",
+   "evidencia": "https://www.bcra.gob.ar/publicaciones/informe-sobre-bancos-octubre-de-2026/",
+   "metodo": "bcra_publicacion",
+   "confirmado_el": "2026-12-18",
+   "desvio_dias": 0,
+   "visto": "2026-12-18T17:37-03:00",
+   "hora_detectada": "17:37",
+   "hora_desde": "16:37"
   },
   "bcra.estado_resumido|2026-12-18|2026-12-15": {
    "estado": "sin_metodo"
@@ -2166,9 +2173,8 @@
   "bcra_calendario": "43fc33ea4825e463689a772a96412fa22460f4768d75f0c8ac3f17c2a461507c",
   "indec_1sem_prox": "17881e7928599de05dd71001f40a4ae20f1795c51f9cc84195711f3cc3fb53f3"
  },
- "ultima_corrida": "2026-12-18T16:37:33-03:00",
+ "ultima_corrida": "2026-12-18T17:37:51-03:00",
  "corridas": [
-  "2026-12-14T12:37-03:00",
   "2026-12-14T13:07-03:00",
   "2026-12-14T13:37-03:00",
   "2026-12-14T14:07-03:00",
@@ -2287,6 +2293,7 @@
   "2026-12-18T15:07-03:00",
   "2026-12-18T15:37-03:00",
   "2026-12-18T16:07-03:00",
-  "2026-12-18T16:37-03:00"
+  "2026-12-18T16:37-03:00",
+  "2026-12-18T17:37-03:00"
  ]
 }
