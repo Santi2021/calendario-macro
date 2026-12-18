@@ -1,5 +1,9 @@
 # Reporte del 2026-12-18
 
+## Confirmados
+- 2026-12-18 Mercado de trabajo. Tasas e indicadores socioeconómicos. Tercer trimestre de 2026: indec_informes
+- 2026-12-18 Intercambio comercial argentino (ICA). Bienes. Noviembre de 2026: indec_informes
+
 ## Hoy se publica
 - Informe sobre Bancos
 - Estado resumido de activos y pasivos del BCRA
