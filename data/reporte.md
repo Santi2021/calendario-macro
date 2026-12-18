@@ -8,3 +8,6 @@
 - ADIMRA metalurgia
 - Informativo semanal BCR
 - Inflación semanal alimentos LCG
+
+## Log técnico
+[fallo] indec.ica prensa: Google News HTTP 429
