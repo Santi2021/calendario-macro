@@ -10,4 +10,5 @@
 - Inflación semanal alimentos LCG
 
 ## Log técnico
-[fallo] indec.ica prensa: Google News HTTP 429
+[fallo] priv.utdt_icc prensa: https://news.google.com/rss/search?q=%22confianza+del+consumidor%22+%22Di+Tella%22+after:2026-12-13+before:2026-12-19&hl=es-419&gl=AR&ceid=AR:es-419: HTTP 503
+[fallo] indec.ica prensa: https://news.google.com/rss/search?q=INDEC+comercial+exportaciones+importaciones+after:2026-12-14+before:2026-12-19&hl=es-419&gl=AR&ceid=AR:es-419: HTTP 503
