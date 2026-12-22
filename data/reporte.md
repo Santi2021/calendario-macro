@@ -8,6 +8,3 @@
 - Escrituras CABA
 - Consumo masivo Scentia
 - Actividad industrial UIA
-
-## Log técnico
-[fallo] priv.uia_ceu prensa: Google News HTTP 429
