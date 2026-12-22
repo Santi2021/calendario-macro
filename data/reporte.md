@@ -1,5 +1,8 @@
 # Reporte del 2026-12-22
 
+## Confirmados
+- 2026-12-22 Escrituras CABA: rss
+
 ## Hoy se publica
 - 16:00 Balanza de pagos, posición de inversión internacional y deuda externa. Tercer trimestre de 2026
 - 16:00 Encuesta de tendencia de negocios. Industria manufacturera. Expectativas diciembre 2026-febrero 2027
