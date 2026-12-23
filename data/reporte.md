@@ -1,10 +1,11 @@
-# Reporte del 2026-12-22
+# Reporte del 2026-12-23
 
 ## Hoy se publica
-- 16:00 Balanza de pagos, posición de inversión internacional y deuda externa. Tercer trimestre de 2026
-- 16:00 Encuesta de tendencia de negocios. Industria manufacturera. Expectativas diciembre 2026-febrero 2027
-- 16:00 Encuesta de tendencia de negocios. Supermercados y autoservicios mayoristas. Expectativas diciembre 2026-febrero 2027
-- Producción de petróleo y gas
-- Escrituras CABA
-- Consumo masivo Scentia
-- Actividad industrial UIA
+- Planilla de reservas internacionales y liquidez en moneda extranjera
+- 16:00 Evolución de la distribución del ingreso (EPH). Tercer trimestre de 2026
+- 16:00 Estadísticas de turismo internacional. Noviembre de 2026
+- Expectativas de inflación Di Tella
+
+## Log técnico
+[fallo] priv.utdt_ei pagina_periodo: https://www.utdt.edu/listado_contenidos.php?id_item_menu=4982: HTTP 403
+[sondeo] bcra_listado: https://www.bcra.gob.ar/wp-json/bcra/v1/publicaciones?category=informes,estadisticas&lang=es&action=total: HTTPSConnectionPool(host='www.bcra.gob.ar', port=443)
