@@ -11,13 +11,14 @@
   "bcra.bancos|2026-11-13|",
   "priv.scentia|2026-11-25|",
   "priv.utdt_ei|2026-11-26|",
-  "priv.utdt_icc|2026-12-17|"
+  "priv.utdt_icc|2026-12-17|",
+  "metodo:pagina_periodo"
  ],
  "manana": "2026-12-23",
  "ultimo_resultado": {
-  "cuando": "2026-12-23T09:09-03:00",
-  "tipo": "manana",
+  "cuando": "2026-12-23T19:07-03:00",
+  "tipo": "cierre",
   "resultado": "ok"
  },
- "cierre": "2026-12-22"
+ "cierre": "2026-12-23"
 }
