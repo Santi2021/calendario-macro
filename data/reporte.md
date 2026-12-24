@@ -10,5 +10,4 @@
 - Expectativas de inflación Di Tella
 
 ## Log técnico
-[fallo] priv.uia_ceu prensa: Google News HTTP 429
 [fallo] priv.utdt_ei pagina_periodo: https://www.utdt.edu/listado_contenidos.php?id_item_menu=4982: HTTP 403
