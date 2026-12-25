@@ -1,4 +1,4 @@
-# Reporte del 2026-12-24
+# Reporte del 2026-12-25
 
 ## Métodos caídos (3 corridas o más fallando)
 - pagina_periodo
