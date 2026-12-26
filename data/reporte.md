@@ -1,4 +1,7 @@
-# Reporte del 2026-12-25
+# Reporte del 2026-12-26
+
+## Sin evidencia pasada la tolerancia
+- 2026-12-22 Actividad industrial UIA
 
 ## Métodos caídos (3 corridas o más fallando)
 - pagina_periodo
