@@ -1,8 +1,5 @@
 # Reporte del 2026-12-27
 
-## Sin evidencia pasada la tolerancia
-- 2026-12-23 Evolución de la distribución del ingreso (EPH). Tercer trimestre de 2026
-
 ## Sin verificar (ninguna fuente respondió)
 - 2026-12-23 Expectativas de inflación Di Tella
 
