@@ -1,8 +1,5 @@
 # Reporte del 2026-12-28
 
-## Confirmados
-- 2026-12-28 Encuesta de supermercados. Octubre de 2026: prensa (desvío -1 días)
-
 ## Sin verificar (ninguna fuente respondió)
 - 2026-12-23 Expectativas de inflación Di Tella
 
