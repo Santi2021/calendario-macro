@@ -12,12 +12,13 @@
   "priv.scentia|2026-11-25|",
   "priv.utdt_ei|2026-11-26|",
   "priv.utdt_icc|2026-12-17|",
-  "metodo:pagina_periodo"
+  "metodo:pagina_periodo",
+  "indec.eph_distribucion|2026-12-23|2026-Q3"
  ],
  "manana": "2026-12-25",
  "ultimo_resultado": {
-  "cuando": "2026-12-23T19:07-03:00",
-  "tipo": "cierre",
+  "cuando": "2026-12-27T22:12-03:00",
+  "tipo": "noche",
   "resultado": "ok"
  },
  "cierre": "2026-12-25"
