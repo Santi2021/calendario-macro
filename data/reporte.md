@@ -16,3 +16,4 @@
 ## Log técnico
 [fallo] priv.utdt_ei pagina_periodo: https://www.utdt.edu/listado_contenidos.php?id_item_menu=4982: HTTP 403
 [fallo] priv.utdt_icg pagina_periodo: https://www.utdt.edu/ver_contenido.php?id_contenido=1351&id_item_menu=2970: HTTP 403
+[fallo] priv.utdt_icg prensa: Google News HTTP 429
