@@ -1,5 +1,8 @@
 # Reporte del 2026-12-28
 
+## Confirmados
+- 2026-12-28 Índice de Confianza en el Gobierno (UTDT): prensa
+
 ## Sin verificar (ninguna fuente respondió)
 - 2026-12-23 Expectativas de inflación Di Tella
 
