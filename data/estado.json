@@ -2257,14 +2257,14 @@
   },
   "priv.uia_ceu|2026-12-22|": {
    "estado": "demorado",
-   "no_estaba": "2026-12-29T19:37-03:00"
+   "no_estaba": "2026-12-29T20:07-03:00"
   },
   "bcra.planilla_reservas|2026-12-23|2026-11": {
    "estado": "sin_metodo"
   },
   "indec.eph_distribucion|2026-12-23|2026-Q3": {
    "estado": "demorado",
-   "no_estaba": "2026-12-29T19:37-03:00"
+   "no_estaba": "2026-12-29T20:07-03:00"
   },
   "indec.turismo_int|2026-12-23|2026-11": {
    "estado": "confirmado",
@@ -2344,7 +2344,7 @@
   "xlsx_modificado": 0,
   "indec_informes": 0,
   "gob_noticias": 0,
-  "pagina_periodo": 145,
+  "pagina_periodo": 146,
   "pagina_lista": 0,
   "archivo_lm": 0,
   "rss": 0,
@@ -2356,9 +2356,8 @@
   "bcra_calendario": "43fc33ea4825e463689a772a96412fa22460f4768d75f0c8ac3f17c2a461507c",
   "indec_1sem_prox": "51e600f5a381250b619cf358eac035724424819a5fef8b0c7e536d7353521b61"
  },
- "ultima_corrida": "2026-12-29T19:37:28-03:00",
+ "ultima_corrida": "2026-12-29T20:07:22-03:00",
  "corridas": [
-  "2026-12-23T20:37-03:00",
   "2026-12-23T20:41-03:00",
   "2026-12-23T21:07-03:00",
   "2026-12-24T02:55-03:00",
@@ -2477,6 +2476,7 @@
   "2026-12-29T18:07-03:00",
   "2026-12-29T18:38-03:00",
   "2026-12-29T19:07-03:00",
-  "2026-12-29T19:37-03:00"
+  "2026-12-29T19:37-03:00",
+  "2026-12-29T20:07-03:00"
  ]
 }
