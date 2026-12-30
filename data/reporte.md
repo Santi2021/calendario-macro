@@ -1,8 +1,5 @@
 # Reporte del 2026-12-30
 
-## Confirmados
-- 2026-12-30 Dotación de personal de la administración pública nacional, empresas y sociedades. Noviembre de 2026: indec_informes
-
 ## Sin verificar (ninguna fuente respondió)
 - 2026-12-23 Expectativas de inflación Di Tella
 
