@@ -1,8 +1,5 @@
 # Reporte del 2026-12-30
 
-## Confirmados
-- 2026-12-30 Informe de Pagos Minoristas: bcra_publicacion
-
 ## Sin verificar (ninguna fuente respondió)
 - 2026-12-23 Expectativas de inflación Di Tella
 
