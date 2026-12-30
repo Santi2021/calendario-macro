@@ -1,5 +1,5 @@
 codigo,columna_excel,encabezado_original
-bal001,B,"BALANCE CAMBIARIO, Serie_mensual (1), equivalente en dólares estadounidenses / Total"
+bal001,B,"BALANCE CAMBIARIO, Serie_mensual (1), equivalente en millones de dólares estadounidenses / Total"
 bal002,C,CUENTA CORRIENTE CAMBIARIA / Total
 bal003,D,Bienes / Cobros de exportaciones de bienes
 bal004,E,Pagos de importaciones de bienes
