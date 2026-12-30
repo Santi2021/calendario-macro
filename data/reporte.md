@@ -4,6 +4,7 @@
 - 2026-12-23 Expectativas de inflación Di Tella
 
 ## Métodos caídos (3 corridas o más fallando)
+- bcra_publicacion
 - pagina_periodo
 
 ## Hoy se publica
