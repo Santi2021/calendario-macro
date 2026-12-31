@@ -1,8 +1,5 @@
 # Reporte del 2026-12-31
 
-## Confirmados
-- 2026-12-31 Informe de Evolución del Mercado de Cambios y Balance Cambiario: bcra_publicacion (desvío -1 días)
-
 ## Sin verificar (ninguna fuente respondió)
 - 2026-12-23 Expectativas de inflación Di Tella
 

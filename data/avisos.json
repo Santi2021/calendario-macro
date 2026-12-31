@@ -15,10 +15,10 @@
   "metodo:pagina_periodo",
   "indec.eph_distribucion|2026-12-23|2026-Q3"
  ],
- "manana": "2026-12-30",
+ "manana": "2026-12-31",
  "ultimo_resultado": {
-  "cuando": "2026-12-28T19:07-03:00",
-  "tipo": "cierre",
+  "cuando": "2026-12-31T09:07-03:00",
+  "tipo": "manana",
   "resultado": "ok"
  },
  "cierre": "2026-12-30"
