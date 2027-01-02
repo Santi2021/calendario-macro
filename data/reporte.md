@@ -1,4 +1,4 @@
-# Reporte del 2027-01-01
+# Reporte del 2027-01-02
 
 ## Sin verificar (ninguna fuente respondió)
 - 2026-12-23 Expectativas de inflación Di Tella
